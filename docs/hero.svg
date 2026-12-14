@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-label="FRAUDGATE technology architecture illustration">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080E1F"/><stop offset=".57" stop-color="#101B35"/><stop offset="1" stop-color="#182B45"/></linearGradient>
+<radialGradient id="orb"><stop stop-color="#FF9874" stop-opacity=".42"/><stop offset="1" stop-color="#FF9874" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb2"><stop stop-color="#57CEB6" stop-opacity=".26"/><stop offset="1" stop-color="#57CEB6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="560" rx="28" fill="url(#bg)"/>
+<circle cx="1260" cy="285" r="330" fill="url(#orb)"/><circle cx="800" cy="550" r="380" fill="url(#orb2)"/>
+<g opacity=".25" stroke="#7193BC" stroke-width="1"><path d="M55 0 V560"/><path d="M165 0 V560"/><path d="M275 0 V560"/><path d="M385 0 V560"/><path d="M495 0 V560"/><path d="M605 0 V560"/><path d="M715 0 V560"/><path d="M825 0 V560"/><path d="M935 0 V560"/><path d="M1045 0 V560"/><path d="M1155 0 V560"/><path d="M1265 0 V560"/><path d="M1375 0 V560"/><path d="M1485 0 V560"/><path d="M1595 0 V560"/><path d="M0 80 H1600"/><path d="M0 172 H1600"/><path d="M0 264 H1600"/><path d="M0 356 H1600"/><path d="M0 448 H1600"/><path d="M0 540 H1600"/></g>
+<rect x="72" y="75" width="172" height="42" rx="21" fill="#FF9874" fill-opacity=".16" stroke="#FF9874" stroke-opacity=".75"/>
+<text x="96" y="103" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#57CEB6">AI ENGINEERING</text>
+<text x="70" y="197" font-family="Arial, sans-serif" font-size="67" font-weight="800" fill="#F6F9FF">FRAUDGATE</text>
+<text x="70" y="255" font-family="Arial, sans-serif" font-size="34" font-weight="600" fill="#57CEB6">Real-Time Financial Risk Review</text>
+<text x="70" y="316" font-family="Arial, sans-serif" font-size="24" fill="#BDCDE1">Event validation · Deduplication · Explainable review routing</text>
+<g><g><path d="M1261 168 1405 219 V309 Q1405 401 1261 441 Q1117 401 1117 309 V219Z" stroke="#FF9874" stroke-width="10" fill="#FF9874" fill-opacity=".14"/><path d="M1183 314 1234 365 1345 263" stroke="#57CEB6" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="1407" cy="189" r="24" fill="#57CEB6"/></g></g>
+<rect x="70" y="401" width="670" height="2" rx="1" fill="#FF9874" opacity=".75"/>
+<text x="70" y="451" font-family="Arial, sans-serif" font-size="20" fill="#AABBD3">REFERENCE ARCHITECTURE  •  IMPLEMENTED DOMAIN BASELINE</text>
+<text x="70" y="484" font-family="Arial, sans-serif" font-size="17" fill="#8195B1">Synthetic examples  |  No production deployment claimed</text>
+<rect x="25" y="25" width="1550" height="510" rx="20" stroke="#FF9874" stroke-opacity=".30" stroke-width="2" fill="none"/>
+</svg>
