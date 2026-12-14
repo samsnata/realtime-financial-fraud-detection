@@ -1,5 +1,8 @@
 # FraudGate | Real-Time Financial Review
 
+![realtime-financial-fraud-detection portfolio hero graphic](docs/hero.svg)
+
+
 **An event-processing prototype that validates transactions, deduplicates messages and routes threshold breaches for manual review.**
 
 ![FraudGate | Real-Time Financial Review — architecture overview](docs/overview.svg)
